@@ -1,0 +1,23 @@
+<h1>Contacto</h1>
+
+<form onsubmit="validarFormulario(event)">
+  <input type="text" id="nombre" placeholder="Nombre"><br>
+  <input type="email" id="correo" placeholder="Correo"><br>
+  <textarea id="mensaje"></textarea><br>
+  <button type="submit">Enviar</button>
+</form>
+
+<script>
+function validarFormulario(e){
+  e.preventDefault();
+
+  let nombre = document.getElementById("nombre").value;
+  let correo = document.getElementById("correo").value;
+
+  if(nombre === "" || correo === ""){
+    alert("Completa los campos");
+  } else {
+    alert("Mensaje enviado");
+  }
+}
+</script>
